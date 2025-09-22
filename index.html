@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Portafolio — Jesús Del Carmen Pérez Pablo</title>
+  <style>
+    :root{--bg:#0f1724;--card:#111827;--accent:#06b6d4;--muted:#94a3b8;color-scheme:dark}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;background:linear-gradient(180deg,#071029 0%, #071a2a 100%);color:#e6eef6}
+    .container{max-width:980px;margin:40px auto;padding:24px}
+    header{display:flex;gap:20px;align-items:center}
+    .avatar{width:96px;height:96px;border-radius:14px;background:linear-gradient(135deg,var(--accent),#60a5fa);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:28px;color:#022}
+    h1{margin:0;font-size:28px}
+    .meta{color:var(--muted);margin-top:6px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:28px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+    .card h3{margin:0 0 6px 0}
+    .tech{font-size:13px;color:var(--muted);margin-bottom:8px}
+    .project-desc{font-size:15px;line-height:1.5;color:#dbeafe}
+    footer{margin-top:28px;color:var(--muted);font-size:14px}
+    .cta{display:inline-block;margin-top:10px;padding:8px 12px;border-radius:8px;background:linear-gradient(90deg,var(--accent),#7dd3fc);color:#022;font-weight:600;text-decoration:none}
+    @media (max-width:420px){header{flex-direction:column;align-items:flex-start}.avatar{width:80px;height:80px}}
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="avatar">JDP</div>
+      <div>
+        <h1 id="owner-name">Jesús Del Carmen Pérez Pablo</h1>
+        <div class="meta">Matrícula: <strong id="matricula">222H17039</strong> · Estudiante — Proyectos destacados</div>
+      </div>
+    </header>
+
+
+      <article class="card">
+        <h3>Sistema de inventario con alarmas y análisis de ventas</h3>
+        <div class="tech">MySQL · PHP/Node · Analytics · Notificaciones</div>
+        <p>Un sistema de gestión de inventarios pensado para tiendas pequeñas: registra entradas y salidas, calcula los productos más vendidos y genera alertas automáticas cuando el stock baja de un umbral definido. Además incluye un módulo estadístico sencillo que muestra las 10 referencias con mayor rotación, ventas por día y tendencias semanales; esto permite tomar decisiones (reabastecimiento, promociones) basadas en datos. Implementación apta para un proyecto de fin de curso: tablas normalizadas, consultas optimizadas y notificaciones por correo o SMS (simuladas para pruebas).</p>
+        <a class="cta" href="#">Ver proyecto</a>
+      </article>
+
+      <article class="card">
+        <h3>Sistema de reservas de citas para restaurantes</h3>
+        <div class="tech">HTML · CSS · JavaScript · Base de datos · UX</div>
+        <p>Plataforma de reservas con interfaz sencilla para clientes y panel administrativo para el restaurante. Permite seleccionar fecha, hora, número de comensales y menú opcional; el administrador puede confirmar, editar y cancelar reservas. Incluye control de conflictos (bloqueos de mesas), envío de confirmaciones por correo y una vista de calendario para gestionar ocupación. Proyecto pensado para demostrar habilidades en UX, manejo de formularios, persistencia y lógica de negocio.</p>
+        <a class="cta" href="#">Ver proyecto</a>
+      </article>
+
+      <article class="card">
+        <h3>Sitio web informativo para adultos mayores</h3>
+        <div class="tech">HTML accesible · CSS · Contenido educativo · Usabilidad</div>
+        <p>Un sitio dirigido a adultos mayores con contenido sobre salud básica, trámites, actividades comunitarias y guías paso a paso tecnológicas (cómo usar WhatsApp, citas médicas en línea, etc.). Prioriza accesibilidad: tipografías grandes, alto contraste, navegación clara y botones grandes. Incluye una sección de recursos descargables y un pequeño cuestionario para recomendar contenido según necesidades. Proyecto realista de impacto social, ideal para mostrar preocupación por la usabilidad y accesibilidad.</p>
+        <a class="cta" href="#">Ver proyecto</a>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
